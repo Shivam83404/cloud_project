@@ -1,3 +1,4 @@
+
 # CloudWise – Smart Cloud Cost & Service Model Advisor
 
 CloudWise is a cloud decision-support platform that helps users select the right cloud service model and estimate infrastructure costs based on their workload requirements.
@@ -232,6 +233,5 @@ It aims to make cloud planning more understandable, transparent, and cost-effect
 
 **Problem Statement:** CloudWise – Service Model and Cost Advisor
 
----
 
 *CloudWise – Make Smarter Cloud Decisions.*
