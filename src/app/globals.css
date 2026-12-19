@@ -1,0 +1,209 @@
+@import "tailwindcss";
+
+:root {
+  --background: #070b19;
+  --foreground: #f1f5f9;
+  --primary: #6366f1;
+  --secondary: #a855f7;
+  --cyan: #22d3ee;
+  --surface: #111a30;
+  --muted: #94a3b8;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "Segoe UI", Arial, sans-serif;
+  --font-mono: Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--foreground);
+  font-family: "Segoe UI", Arial, sans-serif;
+  background:
+    radial-gradient(ellipse at 10% 0%, #312e8150, transparent 40%),
+    radial-gradient(ellipse at 90% 15%, #164e6350, transparent 35%),
+    #070b19;
+}
+
+/* Main background */
+
+main {
+  background: transparent !important;
+}
+
+/* Headings */
+
+h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+h2, h3 {
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+/* Glass Cards */
+
+.bg-slate-900 {
+  background: linear-gradient(
+    145deg,
+    rgba(25, 36, 65, 0.96),
+    rgba(13, 20, 40, 0.96)
+  ) !important;
+  border-color: rgba(129, 140, 248, 0.22) !important;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+.bg-slate-800 {
+  background: rgba(36, 49, 78, 0.75) !important;
+}
+
+/* Input Fields */
+
+input, select, textarea {
+  color: #f8fafc !important;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 12px;
+  font-family: inherit;
+  transition: all 0.25s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #818cf8;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+  outline: none;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #94a3b8;
+}
+
+/* Gradient Buttons */
+
+button {
+  border-radius: 12px;
+  font-weight: 700;
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  filter: brightness(1.15);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(99, 102, 241, 0.25);
+}
+
+/* Links */
+
+a {
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #a5b4fc;
+}
+
+/* Recommendation cards */
+
+.border-blue-500 {
+  border-color: rgba(99, 102, 241, 0.65) !important;
+  box-shadow: 0 0 25px rgba(99, 102, 241, 0.09);
+}
+
+/* Smooth animations */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+form, section {
+  animation: fadeUp 0.55s ease both;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070b19;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#6366f1, #a855f7);
+  border-radius: 20px;
+}
+
+/* Text selection */
+
+::selection {
+  background: #6366f1;
+  color: white;
+}
+
+/* Mobile */
+
+@media (max-width: 640px) {
+  main {
+    padding: 20px 14px !important;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  form {
+    padding: 18px !important;
+  }
+}
+html,
+body {
+  min-height: 100%;
+  background-color: #EDE7FF !important;
+}
+
+body {
+  background-image: linear-gradient(
+    135deg,
+    #EDE7FF 0%,
+    #E9E4FF 40%,
+    #E0EDFF 100%
+  ) !important;
+  background-attachment: fixed;
+}
+/* Dropdown option visibility fix */
+select {
+  color: #111827 !important;
+  background-color: #ffffff !important;
+  color-scheme: light !important;
+}
+
+select option {
+  color: #111827 !important;
+  background-color: #ffffff !important;
+}
+
+select option:checked {
+  color: #111827 !important;
+  background-color: #e9e4ff !important;
+}
